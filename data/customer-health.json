@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-04-15T08:00:00.000Z",
+  "regions": [
+    {
+      "region": "North America",
+      "nps": 61,
+      "churnRiskPct": 11,
+      "dominantTheme": "Strong onboarding and fast support"
+    },
+    {
+      "region": "Europe",
+      "nps": 42,
+      "churnRiskPct": 24,
+      "dominantTheme": "Pricing sensitivity and procurement delays"
+    },
+    {
+      "region": "Asia",
+      "nps": 54,
+      "churnRiskPct": 18,
+      "dominantTheme": "Localization requests"
+    }
+  ]
+}

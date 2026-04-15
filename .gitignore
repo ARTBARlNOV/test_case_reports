@@ -1,0 +1,8 @@
+backend/node_modules/
+frontend/node_modules/
+backend/dist/
+frontend/dist/
+.DS_Store
+.env
+storage/*
+!storage/.gitkeep

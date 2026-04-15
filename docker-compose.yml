@@ -1,0 +1,9 @@
+services:
+  report-platform:
+    build:
+      context: .
+    container_name: report-platform
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
